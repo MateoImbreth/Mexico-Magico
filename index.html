@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>México Mágico - Cultura y Tradición</title>
+    <meta name="description" content="Explora la rica cultura mexicana: gastronomía, tradiciones, arte y lugares emblemáticos">
+    <link rel="Preload" href="css/estilos.css" as="style">
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.css">
+    
+    <!-- AOS CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    
+    <!-- CSS Principal -->
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="contenedor">
+            <div class="barra">
+                <div class="barra__logo">
+                    <img class="barra__img" src="imagenes/logo.webp" alt="Logo México Mágico">
+                    <a href="#"><h1 class="titulo">MÉXICO MÁGICO</h1></a>
+                </div>
+                <nav class="navegacion">
+                    <a class="navegacion__enlace" href="#inicio">Inicio</a>
+                    <a class="navegacion__enlace" href="#galeria">Galería</a>
+                    <a class="navegacion__enlace" href="#favoritos">Favoritos</a>
+                    <a class="navegacion__enlace" href="#cultura">Cultura</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Banner Hero -->
+    <section class="banner" id="inicio">
+        <img class="banner__lcp-img" 
+             src="imagenes/Fondo mexico gastronomia escritorio.webp" 
+             alt="Gastronomía Mexicana"
+             srcset="imagenes/Fondo mexico gastronomia movil.webp 700w, 
+                     imagenes/Fondo mexico gastronomia escritorio.webp 1400w"
+             sizes="(max-width: 768px) 100vw, 1400px"
+             fetchpriority="high"
+             width="1400" 
+             height="450">
+        <div class="banner__content">
+            <h2 class="banner__content--titulo" id="saludo-dinamico">
+            </h2>
+            <p class="banner__subtitle">Cultura, sabores y tradiciones milenarias</p>
+        </div>
+    </section>
+
+    <!-- Contenido Principal -->
+    <main class="contenedor">
+        <!-- Filtros -->
+        <section class="filtros" data-aos="fade-up">
+            <h2 class="filtros__titulo">Explora por Categoría</h2>
+            <div class="filtros__botones">
+                <button class="filtro-btn activo" data-categoria="todos">
+                    <p>Todos</p> <span class="filtro-contador" id="contador-todos">0</span>
+                </button>
+                <button class="filtro-btn" data-categoria="comida">
+                    <p>🌮 Comida</p><span class="filtro-contador" id="contador-comida">0</span>
+                </button>
+                <button class="filtro-btn" data-categoria="lugares">
+                    <p>🏛️ Lugares</p> <span class="filtro-contador" id="contador-lugares">0</span>
+                </button>
+                <button class="filtro-btn" data-categoria="tradiciones">
+                    <p>🎭 Tradiciones</p> <span class="filtro-contador" id="contador-tradiciones">0</span>
+                </button>
+                <button class="filtro-btn" data-categoria="arte">
+                    <p>🎨 Arte</p> <span class="filtro-contador" id="contador-arte">0</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Galería con Swiper -->
+        <section class="galeria-section" id="galeria" data-aos="fade-up">
+            <div class="swiper galeriaSwiper">
+                <div class="swiper-wrapper" id="galeria-contenedor">
+                    <!-- Items se generarán dinámicamente con JavaScript -->
+                </div>
+                <div class="swiper-pagination"></div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal -->
+    <div class="modal" id="modal">
+        <div class="modal__contenido">
+            <button class="modal__cerrar" id="modal-cerrar" aria-label="Cerrar modal">×</button>
+            <img class="modal__imagen" id="modal-imagen" src="" alt="">
+            <div class="modal__info">
+                <h3 class="modal__titulo" id="modal-titulo"></h3>
+                <span class="modal__categoria" id="modal-categoria"></span>
+                <p class="modal__descripcion" id="modal-descripcion"></p>
+                <p class="modal__region" id="modal-region"></p>
+            </div>
+            <div class="modal__navegacion">
+                <button class="modal__nav-btn" id="modal-anterior">← Anterior</button>
+                <button class="modal__nav-btn" id="modal-siguiente">Siguiente →</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="social-links">
+            <a href="https://www.facebook.com/mateo.imbreth/" aria-label="Facebook">Facebook</a>
+            <a href="https://www.instagram.com/mateo_imb?igsh=cjVhNnU3amY3eDA=" aria-label="Instagram">Instagram</a>
+            <a href="https://www.tiktok.com/@_elteo_?_r=1&_t=ZS-92Y0ogebtJ3" aria-label="TikTok">TikTok</a>
+            <a href="https://w.app/saoqrt" aria-label="WhatsApp">WhatsApp</a>
+        </div>
+        <div class="linea"></div>
+        <p class="derechos">Todos los derechos reservados 2025 - México Mágico</p>
+    </footer>
+
+    <!-- Swiper JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.js"></script>
+    
+    <!-- AOS JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+
+    <!-- Base de Datos -->
+    <script src="js/data.js"></script>
+    
+    <!-- JavaScript Principal -->
+    <script src="js/app.js"></script>
+</body>
+</html>
